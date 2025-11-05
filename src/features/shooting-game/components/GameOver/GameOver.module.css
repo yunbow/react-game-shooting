@@ -1,0 +1,29 @@
+.gameOver {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: var(--color-foreground);
+  text-align: center;
+  font-size: 24px;
+  z-index: 200;
+}
+
+.gameOverHidden {
+  display: none;
+}
+
+.startButton {
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  border-radius: var(--radius);
+}
+
+.startButton:hover {
+  opacity: 0.9;
+}

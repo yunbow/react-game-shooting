@@ -1,0 +1,12 @@
+.ui {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: var(--color-foreground);
+  font-size: 16px;
+  z-index: 100;
+}
+
+.uiItem {
+  margin-bottom: 5px;
+}
